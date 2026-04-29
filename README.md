@@ -16,7 +16,7 @@ For every algorithm implemented, the simulator calculates:
 3.  **Average Waiting & Turnaround Times:** To compare the efficiency of different algorithms.
 
 ## 🛠️ Built With
-* **C / C++** (or your specific language) - Core logic and algorithm implementation.
+* **Java** (or your specific language) - Core logic and algorithm implementation.
 
 ## 📖 How to Run
 1.  **Clone the repository:**
